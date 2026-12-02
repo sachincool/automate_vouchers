@@ -16,8 +16,6 @@ services:
       - WEBHOOK_PATH=${WEBHOOK_PATH:-/webhook/ios-sms}
       - TZ=${TZ:-Asia/Kolkata}
       - NODE_ENV=production
-    ports:
-      - 3000
     volumes:
       - playwright_data:/app/screenshots
     networks:
@@ -43,8 +41,6 @@ services:
       - SWIGGY_DEVICE_ID=${SWIGGY_DEVICE_ID}
       - SWIGGY_TID=${SWIGGY_TID}
       - SWIGGY_TOKEN=${SWIGGY_TOKEN}
-    ports:
-      - 5678
     volumes:
       - n8n_data:/home/node/.n8n
       - ./n8n-otp-voucher-workflow.json:/workflows/n8n-otp-voucher-workflow.json:ro
